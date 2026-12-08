@@ -1,0 +1,8 @@
+{
+  "name": "Lumagram",
+  "description": "A visual social photography platform with stories, curated feeds, explore grids, direct messaging, and real-time community publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
